@@ -14,9 +14,9 @@ export function Logo({
   className?: string;
 }) {
   const sizes = {
-    sm: { box: "h-8 w-8 text-sm", text: "text-base" },
-    md: { box: "h-10 w-10 text-base", text: "text-lg" },
-    lg: { box: "h-12 w-12 text-lg", text: "text-xl" },
+    sm: { box: "h-8 w-8 text-sm", text: "text-sm" },
+    md: { box: "h-10 w-10 text-base", text: "text-base" },
+    lg: { box: "h-12 w-12 text-lg", text: "text-lg" },
   } as const;
   const colors =
     variant === "light"
@@ -41,7 +41,7 @@ export function Logo({
         OSA
       </span>
       <span className="flex flex-col leading-tight">
-        <span className={sizes[size].text}>Old Skull</span>
+        <span className={sizes[size].text}>{config.appName}</span>
         <span className="text-[10px] font-medium uppercase tracking-widest opacity-70">
           Year Group 2008
         </span>
